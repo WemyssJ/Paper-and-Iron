@@ -2,7 +2,7 @@
 
 A turn-based strategy game for phones, inspired by Advance Wars and The Battle of Polytopia. Lead the Iron Dominion through the smog, from green homeland across burning Ashland to the enemy's snowfields, and take their headquarters within 30 turns.
 
-Capture towns, build woodmills, mines and refineries, research new technology, and send out infantry, scout cars, tanks and artillery. Everything is played by tapping.
+Capture towns, build woodmills, mines and refineries, research new technology, and send out ten kinds of unit, from infantry and tanks to airships and gunboats. Everything is played by tapping.
 
 **Play: https://wemyssj.github.io/Sootfall/**
 
@@ -12,4 +12,4 @@ Progress is saved in your own browser. Clearing the browser's data for the site 
 
 This is a free game and an early version. It is not made or endorsed by the makers of Advance Wars or The Battle of Polytopia.
 
-Licences are in `licences.txt`. Version v0.3.1.
+Licences are in `licences.txt`. Version v0.4.0.
