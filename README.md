@@ -12,4 +12,4 @@ Progress is saved in your own browser. Clearing the browser's data for the site 
 
 This is a free game and an early version. It is not made or endorsed by the makers of Advance Wars or The Battle of Polytopia.
 
-Licences are in `licences.txt`. Version v0.0.40.
+Licences are in `licences.txt`. Version v0.0.41.
