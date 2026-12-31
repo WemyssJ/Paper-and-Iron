@@ -1,10 +1,10 @@
-# Paper & Iron: A dieselpunk war on a tabletop
+# Paper & Iron
 
-A turn-based strategy game for phones, inspired by Advance Wars and The Battle of Polytopia. Lead the Iron Dominion through the smog, from green homeland across burning Ashland to the enemy's snowfields, and take their headquarters before the turns run out. Maps come in four sizes, with up to 11 enemies on the largest.
+A turn-based strategy game for phones, inspired by Advance Wars and The Battle of Polytopia. Lead one of six factions, build up your towns and army, and take the enemy headquarters before the turns run out. Maps come in four sizes, with up to 11 enemies on the largest.
 
-Capture towns, build woodmills, mines and refineries, research new technology, and send out ten kinds of unit, from infantry and tanks to airships and gunboats. Everything is played by tapping.
+Capture towns, build woodmills, mines and refineries, research new technology, and send out infantry, tanks, trains, airships and battleships. Play a single battle, a five-map campaign, Golden Age, Last Stand, the Daily Battle, or two players on one phone. Everything is played by tapping.
 
-**Play: https://wemyssj.github.io/Sootfall/**
+**Play: https://wemyssj.github.io/Paper-and-Iron/**
 
 On an iPhone, open the link in Safari and choose Share, then Add to Home Screen, to play it full screen.
 
